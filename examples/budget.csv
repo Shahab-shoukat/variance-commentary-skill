@@ -1,0 +1,13 @@
+period,account_code,account_name,budget_amount,budget_volume
+2026-10,4000,Sales - Wholesale,120000.00,4000
+2026-10,4100,Sales - Retail,60000.00,3000
+2026-10,4200,Sundry income (exempt),1200.00,
+2026-10,5000,Cost of goods sold,99000.00,
+2026-10,5100,Freight and carriage,10000.00,
+2026-10,6000,Wages and salaries,31200.00,
+2026-10,6100,Rent and rates,7500.00,
+2026-10,6200,Utilities,2800.00,
+2026-10,6300,Marketing,5000.00,
+2026-10,6400,Professional fees,2500.00,
+2026-10,6500,Depreciation,3400.00,
+2026-10,6600,Bank charges,100.00,
